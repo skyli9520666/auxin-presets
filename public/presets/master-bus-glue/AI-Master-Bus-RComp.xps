@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<PresetXMLTree version="2">
+    <Preset Name="AI-Master-Bus-RComp" GenericType="ARCS">
+            <PresetHeader>
+                <PluginName>RComp</PluginName>
+                <PluginSubComp>URCS</PluginSubComp>
+                <PluginVersion>14.0.83.84</PluginVersion>
+                <ReadOnly>false</ReadOnly>
+            </PresetHeader>
+        <PresetData Setup="CURRENT">
+            <Parameters Type="RealWorld">
+                500 -28 0 * * * * * 200 1.5
+* * * * * * * * * *
+* * * * * * * *
+            </Parameters>
+            <PluginSpecificXMLData />
+        </PresetData>
+    </Preset>
+</PresetXMLTree>

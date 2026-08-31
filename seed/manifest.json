@@ -1,0 +1,90 @@
+{
+  "products": [
+    {
+      "slug": "sm58-rap-tracking",
+      "name": "SM58 Rap Tracking",
+      "category": "vocal",
+      "plugin_family": "FabFilter",
+      "chain_type": "tracking",
+      "tags": ["Vocals", "Rap", "SM58", "Tracking"],
+      "description": "SM58 说唱人声追踪 EQ —— 零延迟录音监听链。100Hz HPF 给 808 让位，压近讲效应，2.5k 提辅音咬字，5.5k 压存在感峰，10k 补动圈高频。",
+      "spec_source": "C:/Users/Kai/.claude/skills/auxin-mixing/specs/sm58-rap-tracking.json",
+      "files": [
+        { "src": "C:/Users/Kai/Documents/FabFilter/Presets/Pro-Q 4/Kai Rap/SM58 Rap Tracking.ffp", "name": "SM58 Rap Tracking - Pro-Q 4.ffp" },
+        { "src": "C:/Users/Kai/Documents/FabFilter/Pro-Q 3/Kai Rap/SM58 Rap Tracking.ffp", "name": "SM58 Rap Tracking - Pro-Q 3.ffp" }
+      ],
+      "install_md": "# SM58 Rap Tracking\n\n追踪 EQ（录音监听链）· Pro-Q 3 + Pro-Q 4 · **零延迟**\n\n## 安装\n\n- **Pro-Q 4**：把 `SM58 Rap Tracking - Pro-Q 4.ffp` 放到\n  `C:\\Users\\Kai\\Documents\\FabFilter\\Presets\\Pro-Q 4\\Kai Rap\\`（没有 Kai Rap 文件夹就建一个）\n- **Pro-Q 3**：把 `SM58 Rap Tracking - Pro-Q 3.ffp` 放到\n  `C:\\Users\\Kai\\Documents\\FabFilter\\Pro-Q 3\\Kai Rap\\`\n\nCubase 里 Pro-Q 预设浏览器 → Kai Rap → SM58 Rap Tracking。\n\n## 这个预设干什么\n\n100Hz HPF（808 空间 + 消喷音）· 250Hz −3.5（近讲浑浊）· 500Hz −2（盒感）·\n2.5kHz +2.5（辅音攻击）· 5.5kHz −2（压 SM58 存在感峰）· 10kHz +2（补动圈高频衰减）。\n\nProcessing Mode = Zero Latency，录音监听专用。\n\n## 先拧这两个钮\n\n- 觉得太亮 → 5.5kHz 坑挖深到 −3\n- 咬字不够 → 2.5kHz 推到 +3.5"
+    },
+    {
+      "slug": "udg-rap-tracking",
+      "name": "UDG Rap Tracking",
+      "category": "vocal",
+      "plugin_family": "Multi",
+      "chain_type": "tracking",
+      "tags": ["Vocals", "Rap", "Autotune", "Tracking", "Waves"],
+      "description": "UDG 说唱人声全链追踪 —— 纯 Waves 一键链（NS1 → Waves Tune Real-Time → Q10 → DeEsser → CLA-2A），直接生成 `.fxchainpreset` 拖进 Cubase，录音监听自动调音 + 压缩。",
+      "spec_source": "C:/Users/Kai/.claude/skills/auxin-mixing/specs/udg-rap-tracking.json",
+      "files": [
+        { "src": "C:/Users/Kai/Documents/Steinberg/FX Chain Presets/UDG Rap Tracking.fxchainpreset", "name": "UDG Rap Tracking.fxchainpreset" },
+        { "src": "C:/Users/Kai/Documents/FabFilter/Presets/Pro-Q 4/UDG Rap/UDG Rap Tracking.ffp", "name": "UDG Rap Tracking - Pro-Q 4.ffp" },
+        { "src": "C:/Users/Kai/Documents/FabFilter/Pro-Q 3/UDG Rap/UDG Rap Tracking.ffp", "name": "UDG Rap Tracking - Pro-Q 3.ffp" }
+      ],
+      "install_md": "# UDG Rap Tracking\n\n说唱人声**一键追踪链** · 纯 Waves 直接合成 `.fxchainpreset` · 录音监听用\n\n## 安装\n\n1. **一键链**：把 `UDG Rap Tracking.fxchainpreset` 放到\n   `C:\\Users\\Kai\\Documents\\Steinberg\\FX Chain Presets\\`\n2. Cubase 轨道插入机架 → Load FX Chain Preset → UDG Rap Tracking\n\n链内容：`NS1 降噪 → Waves Tune Real-Time 自动调音 → Q10 EQ → DeEsser → CLA-2A`。\n自动调音在监听链里，录进去的文件是干净的（听湿录干）。\n\n## 先拧这两个钮\n\n- 调音太快/太机械 → WTR Retune Speed 调慢\n- 压缩不够 → CLA-2A IN 旋钮推高（默认 Trim −4）\n\n## Pro-Q 版本（可选）\n\n嫌 Waves Tune 重？单 EQ 场景用 `UDG Rap Tracking - Pro-Q 4/3.ffp`，放法同 SM58。"
+    },
+    {
+      "slug": "folk-guitar-loop",
+      "name": "Folk Guitar Loop",
+      "category": "instrument",
+      "plugin_family": "FabFilter",
+      "chain_type": "tracking",
+      "tags": ["Guitar", "Acoustic", "Folk", "Loop"],
+      "description": "民谣木吉他循环录音 EQ —— 温和处理，75Hz HPF 保住低 E，200Hz 控琴体共振，2.5k 提拨弦清晰度，5k 压指套声，10k 补空气感。零延迟。",
+      "spec_source": "C:/Users/Kai/.claude/skills/auxin-mixing/specs/folk-guitar-loop.json",
+      "files": [
+        { "src": "C:/Users/Kai/Documents/FabFilter/Presets/Pro-Q 4/Kai Guitar/Folk Guitar Loop.ffp", "name": "Folk Guitar Loop - Pro-Q 4.ffp" },
+        { "src": "C:/Users/Kai/Documents/FabFilter/Pro-Q 3/Kai Guitar/Folk Guitar Loop.ffp", "name": "Folk Guitar Loop - Pro-Q 3.ffp" }
+      ],
+      "install_md": "# Folk Guitar Loop\n\n木吉他循环录音 EQ · Pro-Q 3 + Pro-Q 4 · **零延迟**\n\n## 安装\n\n- **Pro-Q 4**：`Folk Guitar Loop - Pro-Q 4.ffp` →\n  `C:\\Users\\Kai\\Documents\\FabFilter\\Presets\\Pro-Q 4\\Kai Guitar\\`\n- **Pro-Q 3**：`Folk Guitar Loop - Pro-Q 3.ffp` →\n  `C:\\Users\\Kai\\Documents\\FabFilter\\Pro-Q 3\\Kai Guitar\\`\n\n## 这个预设干什么\n\n全部动作 ≤ ±2.5dB，刻意保守——循环录音要和别的轨叠，不抢戏。\n75Hz HPF（低 E 是 82Hz，保住琴体）· 200Hz −2（琴体共振）· 2.5k +2.5（拨弦清晰度）·\n5k −1.5（指套声）· 10k +2（空气感）。\n\n## 先拧这两个钮\n\n- 太闷 → 200Hz 挖到 −3 / −4\n- 太钝 → 2.5k 推到 +3.5 或 10k 推到 +3"
+    },
+    {
+      "slug": "rap-vocal-mix",
+      "name": "AI Rap Vocal Mix",
+      "category": "vocal",
+      "plugin_family": "Multi",
+      "chain_type": "mixing",
+      "tags": ["Vocals", "Rap", "SM58", "Mixing"],
+      "description": "SM58 说唱人声混音链（4 插件全生成）：soothe2 动态去共振 → UAD LA-2A 光学压缩 → CLA-2A 音色压缩 → RC-20 磁带质感。混音总线插，无延迟限制。",
+      "spec_source": "C:/Users/Kai/.claude/skills/auxin-mixing/specs/rap-vocal-mix.json",
+      "files": [
+        { "src": "C:/Users/Kai/Documents/oeksound/soothe2/Presets/AI-Rap-Vocal-Soothe.preset", "name": "AI-Rap-Vocal-Soothe.preset" },
+        { "src": "C:/Users/Kai/Documents/Universal Audio/Presets/Plug-Ins/uaudio_teletronix_la-2a_tc/AI-Rap-Vocal-LA2A.json", "name": "AI-Rap-Vocal-LA2A.json" },
+        { "src": "C:/Users/Public/Waves Audio/Plug-In Settings/CLA-2A User Presets/AI-Rap-Vocal-CLA2A.xps", "name": "AI-Rap-Vocal-CLA2A.xps" },
+        { "src": "C:/Users/Kai/Documents/RC-20 Retro Color/00100/AI-Rap-Vocal-RC20.RC20Preset", "name": "AI-Rap-Vocal-RC20.RC20Preset" }
+      ],
+      "install_md": "# AI Rap Vocal Mix\n\nSM58 说唱人声**混音链**（4 插件全生成）· 插入顺序：\n`soothe2 → UAD LA-2A → CLA-2A → RC-20`\n\n## 安装\n\n每个文件放进对应插件的用户预设目录：\n\n| 插件 | 文件 | 放这里 |\n|---|---|---|\n| soothe2 | `AI-Rap-Vocal-Soothe.preset` | `C:\\Users\\Kai\\Documents\\oeksound\\soothe2\\Presets\\` |\n| UAD LA-2A | `AI-Rap-Vocal-LA2A.json` | `C:\\Users\\Kai\\Documents\\Universal Audio\\Presets\\Plug-Ins\\uaudio_teletronix_la-2a_tc\\` |\n| CLA-2A | `AI-Rap-Vocal-CLA2A.xps` | `C:\\Users\\Public\\Waves Audio\\Plug-In Settings\\CLA-2A User Presets\\` |\n| RC-20 | `AI-Rap-Vocal-RC20.RC20Preset` | `C:\\Users\\Kai\\Documents\\RC-20 Retro Color\\00100\\` |\n\n逐个在插件预设浏览器里加载，按顺序插到人声轨（RC-20 可选，觉得抢戏就 bypass）。\n\n## 各插件干什么\n\n- **soothe2**：动态去共振，替掉静态 EQ 坑（180/450/900Hz 近讲堆积 + 5k 齿音），Mix 70% 保瞬态\n- **LA-2A**：光学压缩，慢攻击不动瞬态，压音量摆动\n- **CLA-2A**：音色压缩（Analog on, Trim −4），LA-2A 电路失真胶合人声\n- **RC-20**：磁带质感（Magnetic 35%），「高级磁带」不是 lo-fi\n\n## 先拧这三个钮\n\n- soothe2 depth：5 是轻到中，齿音重推到 7-8\n- LA-2A peak_reduct：0.6 适中，想更稳推到 0.8\n- RC-20 Magnetic：0.35 是质感，0.6+ 就变效果了"
+    },
+    {
+      "slug": "master-bus-glue",
+      "name": "AI Master Bus Glue",
+      "category": "mixbus",
+      "plugin_family": "Multi",
+      "chain_type": "mixing",
+      "tags": ["Mixbus", "Glue", "Saturation"],
+      "description": "母带总线胶合链（2 插件全生成）：RComp 1.5:1 总线压缩约 2-3dB GR 胶合，Goliath 透明总线饱和。插 RComp → Goliath，限幅在 Goliath 后面。",
+      "spec": {
+        "name": "AI Master Bus Glue",
+        "tags": ["Mixbus", "Glue", "Saturation"],
+        "description": "2-bus glue + saturation, both generated. RComp THRESH -28 / RATIO 1.5 / ATTACK 200ms / RELEASE 500ms / OUTPUT 0; Goliath compressor + EQ on, default knobs, knob4 = drive.",
+        "chain": [
+          { "plugin": "Waves RComp", "preset": "AI-Master-Bus-RComp.xps", "dir": "C:/Users/Public/Waves Audio/Plug-In Settings/RComp User Presets/", "intent": "Bus glue, ~2-3dB GR on loudest sections. THRESH -28, RATIO 1.5, ATTACK 200ms, RELEASE 500ms.", "params": { "THRESH": -28, "RATIO": 1.5, "ATTACK": 200, "RELEASE": 500, "OUTPUT": 0 } },
+          { "plugin": "Goliath", "preset": "AI-Master-Bus-Goliath.rcp", "dir": "C:/Users/Kai/Documents/ToneEmpire/Presets/GoliathV2/", "intent": "Transparent bus saturation. Compressor + EQ stages on, default knobs; knob4 = drive.", "params": { "knob4": 0.5 } }
+        ]
+      },
+      "files": [
+        { "src": "C:/Users/Public/Waves Audio/Plug-In Settings/RComp User Presets/AI-Master-Bus-RComp.xps", "name": "AI-Master-Bus-RComp.xps" },
+        { "src": "C:/Users/Kai/Documents/ToneEmpire/Presets/GoliathV2/AI-Master-Bus-Goliath.rcp", "name": "AI-Master-Bus-Goliath.rcp" }
+      ],
+      "install_md": "# AI Master Bus Glue\n\n母带总线胶合链 · 2 插件全生成 · 插入顺序：`RComp → Goliath`\n\n## 安装\n\n| 插件 | 文件 | 放这里 |\n|---|---|---|\n| Waves RComp | `AI-Master-Bus-RComp.xps` | `C:\\Users\\Public\\Waves Audio\\Plug-In Settings\\RComp User Presets\\` |\n| Goliath | `AI-Master-Bus-Goliath.rcp` | `C:\\Users\\Kai\\Documents\\ToneEmpire\\Presets\\GoliathV2\\` |\n\n2-bus 上按顺序插 RComp → Goliath，在插件预设浏览器加载。\n\n## 各插件干什么\n\n- **RComp**：THRESH −28 / RATIO 1.5 / ATTACK 200ms / RELEASE 500ms / OUTPUT 0 ——\n  胶合，最响段落 ~2-3dB GR\n- **Goliath**：压缩 + EQ 默认打开，透明总线饱和\n\n## 先拧这两个钮\n\n- 想压更多 → RComp THRESH 往下拉\n- 想更胶 → Goliath knob4（drive）往上推\n\n限幅器（Stealth Limiter / Pro-L 2）放 Goliath **后面**，ceiling −1dB。"
+    }
+  ]
+}

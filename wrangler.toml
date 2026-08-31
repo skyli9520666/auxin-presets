@@ -1,0 +1,26 @@
+# 顶层配置必须先于所有 [table] 块，否则会被 TOML 解析器吞进上一个 table
+name = "auxin-presets"
+main = "src/index.ts"
+compatibility_date = "2026-08-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+observability = { enabled = true }
+
+# 自定义域名：custom_domain=true 会让 wrangler 注册账户级 custom domain（需要 DNS 记录已存在）
+routes = [
+  { pattern = "presets.auxinunion.me", zone_name = "auxinunion.me", custom_domain = true }
+]
+
+# 静态资源：前端 SPA + preset 文件都从 ./public 出；run_worker_first 让 Worker 先接住再分派
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "cloudflare-pay-db"
+database_id = "29ad615e-6eb2-41fd-b6ee-e5e6f5801c13"
+migrations_dir = "migrations"
+
+# R2 桶 auxin-presets 待 Dashboard 启用 R2 后添加 binding，并把文件迁过去

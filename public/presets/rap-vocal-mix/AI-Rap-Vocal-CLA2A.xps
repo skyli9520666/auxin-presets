@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<PresetXMLTree version="2">
+    <Preset Name="AI-Rap-Vocal-CLA2A" GenericType="LA2A">
+            <PresetHeader>
+                <PluginName>CLA-2A</PluginName>
+                <PluginSubComp>LA2S</PluginSubComp>
+                <PluginVersion>14.0.83.84</PluginVersion>
+                <ReadOnly>false</ReadOnly>
+            </PresetHeader>
+        <PresetData Setup="CURRENT">
+            <Parameters Type="RealWorld">
+                * * * * * 1 * 1 * *
+* * * * * * * * * *
+* * * * * * * * * *
+* * * * * * * * * *
+* * * * * * * * * *
+* * * * * * * * * *
+* * * * * * * * * *
+* * * * * * * * * *
+* * * * * * * * * *
+* * * * * * * * * *
+* * * * * * * * * *
+* * * * * * * * * *
+* * * * * * * * * *
+* * * * * * * * * *
+1 * * * * * * * * *
+* * * * * * * * * *
+* * * * * * * * * *
+* * * * * * * * * *
+* * * * * * * * * *
+* * * * * * * * * *
+* * * * * * -4
+            </Parameters>
+            <PluginSpecificXMLData />
+        </PresetData>
+    </Preset>
+</PresetXMLTree>

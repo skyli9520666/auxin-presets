@@ -1,0 +1,917 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FxChainPreset>
+   <member name="MediaBay">
+      <list name="PAttr" type="obj">
+         <obj class="StMedia::PStringIDMediaAttribute" ID="3722829184">
+            <string name="ID" value="MediaType"/>
+            <int name="Type" value="8"/>
+            <int name="Flags" value="2"/>
+            <string name="String" value="FxChainPreset" wide="true"/>
+         </obj>
+      </list>
+   </member>
+   <member name="Folder">
+      <int name="RuntimeID" value="543"/>
+      <int name="Bypass" value="0"/>
+      <int name="SeparationPosition" value="14"/>
+      <list name="Slot" type="list">
+         <item>
+            <int name="RuntimeID" value="544"/>
+            <string name="Plugin isA" value="VstCtrlInternalEffect"/>
+            <member name="Plugin">
+               <member name="Plugin UID">
+                  <string name="GUID" value="565354414E534D6E7331206D6F6E6F00" wide="true"/>
+               </member>
+               <string name="Plugin Name" value="NS1 Mono" wide="true"/>
+               <int name="Audio Input Count" value="1"/>
+               <list name="Audio Input Arrangement" type="list">
+                  <item>
+                     <list name="Type" type="int">
+                        <item value="0"/>
+                     </list>
+                  </item>
+               </list>
+               <int name="Audio Output Count" value="1"/>
+               <list name="Audio Output Arrangement" type="list">
+                  <item>
+                     <list name="Type" type="int">
+                        <item value="0"/>
+                     </list>
+                  </item>
+               </list>
+               <int name="Event Input Count" value="0"/>
+               <int name="Event Output Count" value="0"/>
+               <bin name="audioComponent">
+						00000D8E0000000300000001414E534D7365744100000D72585073743C507265
+						7365744368756E6B584D4C547265652076657273696F6E3D2232223E0A203C50
+						7265736574204E616D653D22222047656E65726963547970653D22414E533122
+						3E0A20203C5072657365744865616465723E0A2020203C506C7567696E4E616D
+						653E4E53313C2F506C7567696E4E616D653E0A2020203C506C7567696E537562
+						436F6D703E414E534D3C2F506C7567696E537562436F6D703E0A2020203C506C
+						7567696E56657273696F6E3E31342E302E38332E38343C2F506C7567696E5665
+						7273696F6E3E0A2020203C41637469766553657475703E53455455505F413C2F
+						41637469766553657475703E0A2020203C4C6F61644D656E7543617465676F72
+						793E466163746F72793C2F4C6F61644D656E7543617465676F72793E0A202020
+						3C526561644F6E6C793E747275653C2F526561644F6E6C793E0A20203C2F5072
+						657365744865616465723E0A20203C507265736574446174612053657475703D
+						2253455455505F41223E0A2020203C506172616D657465727320547970653D22
+						5265616C576F726C64223E363120312E31303030303030303030303030303030
+						3838382030202D32302031303032203530202D313030202D313030202D383020
+						322E333939393939393939393939393939393131320A3132202D31372E383939
+						39393939393939393939393835373920302031383220312E3130303030303030
+						30303030303030303838382030202D323020313030322035300A2D313030202D
+						313030202D383020322E33393939393939393939393939393939313132203132
+						202D31372E38393939393939393939393939393835373920302035333720312E
+						313030303030303030303030303030303838380A30202D323020313030322035
+						30202D313030202D313030202D383020322E3339393939393939393939393939
+						39393131322031320A2D31372E38393939393939393939393939393835373920
+						30203135383620312E313030303030303030303030303030303838382030202D
+						32302031303032203530202D3130300A2D313030202D383020322E3339393939
+						3939393939393939393939313132203132202D31372E38393939393939393939
+						39393939383537392030203436383820312E3130303030303030303030303030
+						303038383820300A2D32302031303032203530202D313030202D313030202D38
+						3020322E33393939393939393939393939393939313132203132202D31372E38
+						39393939393939393939393939383537390A3020313338353720312E31303030
+						3030303030303030303030303838382030202D32302031303032203530202D31
+						3030202D3130300A2D383020322E333939393939393939393939393939393131
+						32203132202D31372E3839393939393939393939393939383537392030203020
+						30203020300A30203020302036312E3433333333333333333333333333373132
+						332031333835362E363636363636363636363636303620302E36303030303030
+						3030303030303030303838383220312E38393939393939393939393939393939
+						313132203120300A3420302E3537303030303030303030303030303036323137
+						203230302E3430303030303030303030303030353638203230302E3430303030
+						30303030303030303035363820302030203120302034350A302E343030303030
+						303030303030303030303232322030203020312030203132302031203020300A
+						3120302033303820312030203020312030203635300A31203020302031203020
+						313336322031203020300A312030203238353120312030203020312030203630
+						31320A31203020302031203020313230373920302E35203020300A3120312031
+						20312031203120302E313030303030303030303030303030303035353520382E
+						3520300A302031303032203530202D313030202D313030202D383020322E3339
+						393939393939393939393939393931313220353020300A302030203020302030
+						203020322031202D3132300A2D313230202D31303020302E3635303030303030
+						30303030303030303232322031203230303020313030202D34302030202D3230
+						0A31392E39343939393939393939393939393932383920313030203020362030
+						20362031202D3120300A36203120302030203320333220302E32303030303030
+						30303030303030303031313120312036300A3130302039393820312031323032
+						37202D31342E3330303030303030303030303030303731312031203330202D31
+						342E333030303030303030303030303030373131202A0A2A202A202A202A202A
+						202A202A202A202A0A30202D3420302E31343939393939393939393939393939
+						393434352032203220302E303830303030303030303030303030303031363635
+						2031302E303039393939393939393939393939373837203120310A302E303233
+						353833333333333333333333333338303839203335202D362032342E33303030
+						30303030303030303030303731312030203130203130302036202A0A2A202A20
+						2A202A202A202A2030203020300A30203020302030203020302030203020300A
+						3C2F506172616D65746572733E0A2020203C506C7567696E5370656369666963
+						584D4C44617461202F3E0A20203C2F507265736574446174613E0A20203C5072
+						65736574446174612053657475703D2253455455505F42223E0A2020203C5061
+						72616D657465727320547970653D225265616C576F726C64223E333020312E31
+						3030303030303030303030303030303838382030202D32302031303032203530
+						202D313030202D313030202D383020322E333939393939393939393939393939
+						393131320A3132202D31372E3839393939393939393939393939383537392030
+						20393920312E313030303030303030303030303030303838382030202D323020
+						313030322035300A2D313030202D313030202D383020322E3339393939393939
+						3939393939393939313132203132202D31372E38393939393939393939393939
+						393835373920302033333020312E313030303030303030303030303030303838
+						380A30202D32302031303032203530202D313030202D313030202D383020322E
+						333939393939393939393939393939393131322031320A2D31372E3839393939
+						393939393939393939383537392030203130393420312E313030303030303030
+						303030303030303838382030202D32302031303032203530202D3130300A2D31
+						3030202D383020322E3339393939393939393939393939393931313220313220
+						2D31372E3839393939393939393939393939383537392030203336323720312E
+						3130303030303030303030303030303038383820300A2D323020313030322035
+						30202D313030202D313030202D383020322E3339393939393939393939393939
+						3939313132203132202D31372E3839393939393939393939393939383537390A
+						3020313230323720312E31303030303030303030303030303030383838203020
+						2D32302031303032203530202D313030202D3130300A2D383020322E33393939
+						393939393939393939393939313132203132202D31372E383939393939393939
+						393939393938353739203020302030203020300A302030203020383020313030
+						303720302E363030303030303030303030303030303838383220312E38393939
+						393939393939393939393939313132203120300A3420302E3537303030303030
+						303030303030303036323137203230302E343030303030303030303030303035
+						3638203230302E34303030303030303030303030303536382030203020312030
+						2034350A302E3430303030303030303030303030303032323220302030203120
+						30203132302031203020300A3120302033303820312030203020312030203635
+						300A31203020302031203020313336322031203020300A312030203238353120
+						31203020302031203020363031320A3120302030203120302031323037392030
+						2E35203020300A312031203120312031203120302E3130303030303030303030
+						30303030303035353520382E3520300A302031303032203530202D313030202D
+						313030202D383020322E33393939393939393939393939393939313132203530
+						20300A302030203020302030203020322031202D3132300A2D313230202D3130
+						3020302E36353030303030303030303030303030323232203120323030302031
+						3030202D34302030202D32300A31392E39343939393939393939393939393932
+						38392031303020302036203020362031202D3120300A36203120302030203320
+						333220302E3230303030303030303030303030303031313120312036300A3130
+						30203939382031203132303237202D37302031203330202D3730202A0A2A202A
+						202A202A202A202A202A202A202A0A30202D3420302E31343939393939393939
+						393939393939393434352032203220302E303830303030303030303030303030
+						3030313636352031302E30303939393939393939393939393937383720312031
+						0A302E303530303030303030303030303030303032373736203335202D362030
+						2030203130203130302036202A0A2A202A202A202A202A202A2030203020300A
+						30203020302030203020302030203020300A3C2F506172616D65746572733E0A
+						2020203C506C7567696E5370656369666963584D4C44617461202F3E0A20203C
+						2F507265736574446174613E0A203C2F5072657365743E0A3C2F507265736574
+						4368756E6B584D4C547265653E0A3C4279706173732056657273696F6E3D2231
+						22204279706173733D223022202F3E0A
+               </bin>
+               <bin name="editController">
+               </bin>
+               <int name="Version" value="1"/>
+               <int name="Editor Size Count" value="1"/>
+               <string name="Editor Name" value="editor"/>
+               <int name="Editor Width" value="345"/>
+               <int name="Editor Height" value="500"/>
+               <int name="Active" value="1"/>
+               <string name="IDString" value="565354414E534D6E7331206D6F6E6F00-1"/>
+               <string name="Bay Program" value="" wide="true"/>
+               <int name="BypassTag" value="10004202"/>
+               <member name="Quick Control">
+                  <int name="InputPageSelect" value="0"/>
+                  <int name="ShowInPluginWindow" value="0"/>
+                  <int name="NumberOfQuickControls" value="8"/>
+                  <obj class="CmArray" name="QCDestinations" ID="3808655416">
+                     <int name="ownership" value="1"/>
+                     <list name="obj" type="obj">
+                        <obj class="QCDestinationValue" ID="3746792896">
+                           <int name="ParameterTag" value="10004202"/>
+                           <string name="NodePath" value="QCRELATIVECHANNELID\0"/>
+                           <string name="OriginalName" value="Bypass" wide="true"/>
+                           <int name="IsRelativePath" value="1"/>
+                           <string name="String" value="Bypass" wide="true"/>
+                        </obj>
+                        <obj class="QCDestinationValue" ID="3746794912">
+                           <int name="ParameterTag" value="4201"/>
+                           <string name="NodePath" value="QCRELATIVECHANNELID\0"/>
+                           <string name="OriginalName" value="NS1" wide="true"/>
+                           <int name="IsRelativePath" value="1"/>
+                           <string name="String" value="NS1" wide="true"/>
+                        </obj>
+                        <obj class="QCDestinationValue" ID="3746794336">
+                           <int name="ParameterTag" value="-1"/>
+                           <string name="NodePath" value=""/>
+                           <string name="OriginalName" value=""/>
+                           <int name="IsRelativePath" value="0"/>
+                           <string name="String" value="" wide="true"/>
+                        </obj>
+                        <obj class="QCDestinationValue" ID="3746795200">
+                           <int name="ParameterTag" value="-1"/>
+                           <string name="NodePath" value=""/>
+                           <string name="OriginalName" value=""/>
+                           <int name="IsRelativePath" value="0"/>
+                           <string name="String" value="" wide="true"/>
+                        </obj>
+                        <obj class="QCDestinationValue" ID="3746794624">
+                           <int name="ParameterTag" value="-1"/>
+                           <string name="NodePath" value=""/>
+                           <string name="OriginalName" value=""/>
+                           <int name="IsRelativePath" value="0"/>
+                           <string name="String" value="" wide="true"/>
+                        </obj>
+                        <obj class="QCDestinationValue" ID="3746793184">
+                           <int name="ParameterTag" value="-1"/>
+                           <string name="NodePath" value=""/>
+                           <string name="OriginalName" value=""/>
+                           <int name="IsRelativePath" value="0"/>
+                           <string name="String" value="" wide="true"/>
+                        </obj>
+                        <obj class="QCDestinationValue" ID="3746793472">
+                           <int name="ParameterTag" value="-1"/>
+                           <string name="NodePath" value=""/>
+                           <string name="OriginalName" value=""/>
+                           <int name="IsRelativePath" value="0"/>
+                           <string name="String" value="" wide="true"/>
+                        </obj>
+                        <obj class="QCDestinationValue" ID="3746796064">
+                           <int name="ParameterTag" value="-1"/>
+                           <string name="NodePath" value=""/>
+                           <string name="OriginalName" value=""/>
+                           <int name="IsRelativePath" value="0"/>
+                           <string name="String" value="" wide="true"/>
+                        </obj>
+                     </list>
+                  </obj>
+                  <int name="RuntimeID" value="1472"/>
+                  <string name="DeviceNode Name" value="Quick Controls" wide="true"/>
+                  <string name="ClassName" value="Quick Controls"/>
+                  <string name="IDString" value="Quick Controls"/>
+                  <int name="NodeFlags" value="6"/>
+                  <int name="NumberClassIDs" value="2"/>
+                  <list name="ClassIDs" type="string">
+                     <item value="AB9705CD467B4D7A946C8860C504F492"/>
+                     <item value="CA1729D088FC4857937F78CC37D45B48"/>
+                  </list>
+               </member>
+               <int name="RuntimeID" value="1469"/>
+            </member>
+            <member name="Patcher">
+               <list name="Prev Output Connections" type="list">
+                  <item>
+                     <int name="Prev Output Speaker Type" value="0"/>
+                     <list name="Prev Output Connection" type="list">
+                        <item>
+                           <int name="ID" value="0"/>
+                           <int name="Arrangement Index" value="0"/>
+                           <int name="Speaker Type" value="0"/>
+                        </item>
+                     </list>
+                  </item>
+               </list>
+               <list name="Input Connections" type="list">
+                  <item>
+                     <int name="Input Speaker Type" value="0"/>
+                     <list name="Input Connection" type="list">
+                        <item>
+                           <int name="ID" value="0"/>
+                           <int name="Arrangement Index" value="0"/>
+                           <int name="Speaker Type" value="0"/>
+                        </item>
+                     </list>
+                  </item>
+               </list>
+            </member>
+            <int name="WasEnableBeforeFreeze" value="0"/>
+            <int name="State" value="1"/>
+            <int name="SlotType" value="-1"/>
+         </item>
+<item>
+            <int name="RuntimeID" value="545"/>
+            <string name="Plugin isA" value="VstCtrlInternalEffect"/>
+            <member name="Plugin">
+               <member name="Plugin UID">
+                  <string name="GUID" value="5653544c564c4d77617665732074756e" wide="true"/>
+               </member>
+               <string name="Plugin Name" value="Waves Tune Real-Time" wide="true"/>
+               <int name="Audio Input Count" value="1"/>
+               <list name="Audio Input Arrangement" type="list">
+                  <item>
+                     <list name="Type" type="int">
+                        <item value="0"/>
+                     </list>
+                  </item>
+               </list>
+               <int name="Audio Output Count" value="1"/>
+               <list name="Audio Output Arrangement" type="list">
+                  <item>
+                     <list name="Type" type="int">
+                        <item value="0"/>
+                     </list>
+                  </item>
+               </list>
+               <int name="Event Input Count" value="0"/>
+               <int name="Event Output Count" value="0"/>
+               <bin name="audioComponent">0000043200000003000000014c564c4d7365744100000416585073743c5072657365744368756e6b584d4c547265652076657273696f6e3d2232223e0a203c507265736574204e616d653d225544472052617020547261636b696e67222047656e65726963547970653d22544e4c56223e0a20203c5072657365744865616465723e0a2020203c506c7567696e4e616d653e57617665732054756e65205265616c2d54696d653c2f506c7567696e4e616d653e0a2020203c506c7567696e537562436f6d703e4c564c4d3c2f506c7567696e537562436f6d703e0a2020203c506c7567696e56657273696f6e3e31342e302e38332e38343c2f506c7567696e56657273696f6e3e0a2020203c41637469766553657475703e53455455505f413c2f41637469766553657475703e0a2020203c4c6f61644d656e7543617465676f72793e557365723c2f4c6f61644d656e7543617465676f72793e0a2020203c526561644f6e6c793e747275653c2f526561644f6e6c793e0a20203c2f5072657365744865616465723e0a20203c507265736574446174612053657475703d2253455455505f41222053657475704e616d653d225544472052617020547261636b696e67223e0a2020203c506172616d657465727320547970653d225265616c576f726c64223e2a202a202a2030202a2030202a202a202a202a202a202a202a202a202a202a202a2031303020312031203230202a20313030202a202a202a202a202a202a202a202a202a202a202a202a202a2031202a202a202a20393030203830202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a0a2020203c2f506172616d65746572733e0a2020203c506c7567696e5370656369666963584d4c44617461202f3e0a20203c2f507265736574446174613e0a20203c507265736574446174612053657475703d2253455455505f42223e0a2020203c506172616d657465727320547970653d225265616c576f726c64223e2a202a202a2030202a2030202a202a202a202a202a202a202a202a202a202a202a2031303020312031203230202a20313030202a202a202a202a202a202a202a202a202a202a202a202a202a2031202a202a202a20393030203830202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a0a2020203c2f506172616d65746572733e0a2020203c506c7567696e5370656369666963584d4c44617461202f3e0a20203c2f507265736574446174613e0a203c2f5072657365743e0a3c2f5072657365744368756e6b584d4c547265653e0a3c4279706173732056657273696f6e3d223122204279706173733d223022202f3e0a</bin>
+               <bin name="editController">
+               </bin>
+               <int name="Version" value="1"/>
+               <int name="Editor Size Count" value="1"/>
+               <string name="Editor Name" value="editor"/>
+               <int name="Editor Width" value="345"/>
+               <int name="Editor Height" value="500"/>
+               <int name="Active" value="1"/>
+               <string name="IDString" value="5653544c564c4d77617665732074756e-1"/>
+               <string name="Bay Program" value="" wide="true"/>
+               <int name="BypassTag" value="10004202"/>
+               <member name="Quick Control">
+                  <int name="InputPageSelect" value="0"/>
+                  <int name="ShowInPluginWindow" value="0"/>
+                  <int name="NumberOfQuickControls" value="8"/>
+                  <obj class="CmArray" name="QCDestinations" ID="3808655416">
+                     <int name="ownership" value="1"/>
+                     <list name="obj" type="obj">
+                          <obj class="QCDestinationValue" ID="3110">
+                             <int name="ParameterTag" value="10004202"/>
+                             <string name="NodePath" value="QCRELATIVECHANNELID\0"/>
+                             <string name="OriginalName" value="Bypass" wide="true"/>
+                             <int name="IsRelativePath" value="1"/>
+                             <string name="String" value="Bypass" wide="true"/>
+                          </obj>
+                          <obj class="QCDestinationValue" ID="3111">
+                             <int name="ParameterTag" value="-1"/>
+                             <string name="NodePath" value=""/>
+                             <string name="OriginalName" value=""/>
+                             <int name="IsRelativePath" value="0"/>
+                             <string name="String" value="" wide="true"/>
+                          </obj>
+                          <obj class="QCDestinationValue" ID="3112">
+                             <int name="ParameterTag" value="-1"/>
+                             <string name="NodePath" value=""/>
+                             <string name="OriginalName" value=""/>
+                             <int name="IsRelativePath" value="0"/>
+                             <string name="String" value="" wide="true"/>
+                          </obj>
+                          <obj class="QCDestinationValue" ID="3113">
+                             <int name="ParameterTag" value="-1"/>
+                             <string name="NodePath" value=""/>
+                             <string name="OriginalName" value=""/>
+                             <int name="IsRelativePath" value="0"/>
+                             <string name="String" value="" wide="true"/>
+                          </obj>
+                          <obj class="QCDestinationValue" ID="3114">
+                             <int name="ParameterTag" value="-1"/>
+                             <string name="NodePath" value=""/>
+                             <string name="OriginalName" value=""/>
+                             <int name="IsRelativePath" value="0"/>
+                             <string name="String" value="" wide="true"/>
+                          </obj>
+                          <obj class="QCDestinationValue" ID="3115">
+                             <int name="ParameterTag" value="-1"/>
+                             <string name="NodePath" value=""/>
+                             <string name="OriginalName" value=""/>
+                             <int name="IsRelativePath" value="0"/>
+                             <string name="String" value="" wide="true"/>
+                          </obj>
+                          <obj class="QCDestinationValue" ID="3116">
+                             <int name="ParameterTag" value="-1"/>
+                             <string name="NodePath" value=""/>
+                             <string name="OriginalName" value=""/>
+                             <int name="IsRelativePath" value="0"/>
+                             <string name="String" value="" wide="true"/>
+                          </obj>
+                          <obj class="QCDestinationValue" ID="3117">
+                             <int name="ParameterTag" value="-1"/>
+                             <string name="NodePath" value=""/>
+                             <string name="OriginalName" value=""/>
+                             <int name="IsRelativePath" value="0"/>
+                             <string name="String" value="" wide="true"/>
+                          </obj>
+</list>
+                  </obj>
+                  <int name="RuntimeID" value="3011"/>
+                  <string name="DeviceNode Name" value="Quick Controls" wide="true"/>
+                  <string name="ClassName" value="Quick Controls"/>
+                  <string name="IDString" value="Quick Controls"/>
+                  <int name="NodeFlags" value="6"/>
+                  <int name="NumberClassIDs" value="2"/>
+                  <list name="ClassIDs" type="string">
+                     <item value="AB9705CD467B4D7A946C8860C504F492"/>
+                     <item value="CA1729D088FC4857937F78CC37D45B48"/>
+                  </list>
+               </member>
+               <int name="RuntimeID" value="3012"/>
+            </member>
+            <member name="Patcher">
+               <list name="Prev Output Connections" type="list">
+                  <item>
+                     <int name="Prev Output Speaker Type" value="0"/>
+                     <list name="Prev Output Connection" type="list">
+                        <item>
+                           <int name="ID" value="0"/>
+                           <int name="Arrangement Index" value="0"/>
+                           <int name="Speaker Type" value="0"/>
+                        </item>
+                     </list>
+                  </item>
+               </list>
+               <list name="Input Connections" type="list">
+                  <item>
+                     <int name="Input Speaker Type" value="0"/>
+                     <list name="Input Connection" type="list">
+                        <item>
+                           <int name="ID" value="0"/>
+                           <int name="Arrangement Index" value="0"/>
+                           <int name="Speaker Type" value="0"/>
+                        </item>
+                     </list>
+                  </item>
+               </list>
+            </member>
+            <int name="WasEnableBeforeFreeze" value="0"/>
+            <int name="State" value="1"/>
+            <int name="SlotType" value="-1"/>
+         </item>
+<item>
+            <int name="RuntimeID" value="546"/>
+            <string name="Plugin isA" value="VstCtrlInternalEffect"/>
+            <member name="Plugin">
+               <member name="Plugin UID">
+                  <string name="GUID" value="5653544551314d713130206d6f6e6f00" wide="true"/>
+               </member>
+               <string name="Plugin Name" value="Q10 Mono" wide="true"/>
+               <int name="Audio Input Count" value="1"/>
+               <list name="Audio Input Arrangement" type="list">
+                  <item>
+                     <list name="Type" type="int">
+                        <item value="0"/>
+                     </list>
+                  </item>
+               </list>
+               <int name="Audio Output Count" value="1"/>
+               <list name="Audio Output Arrangement" type="list">
+                  <item>
+                     <list name="Type" type="int">
+                        <item value="0"/>
+                     </list>
+                  </item>
+               </list>
+               <int name="Event Input Count" value="0"/>
+               <int name="Event Output Count" value="0"/>
+               <bin name="audioComponent">000004dc00000003000000014551314d73657441000004c0585073743c5072657365744368756e6b584d4c547265652076657273696f6e3d2232223e0a203c507265736574204e616d653d225544472052617020547261636b696e67222047656e65726963547970653d2245513130223e0a20203c5072657365744865616465723e0a2020203c506c7567696e4e616d653e513130204d6f6e6f3c2f506c7567696e4e616d653e0a2020203c506c7567696e537562436f6d703e4551314d3c2f506c7567696e537562436f6d703e0a2020203c506c7567696e56657273696f6e3e31342e302e38332e38343c2f506c7567696e56657273696f6e3e0a2020203c41637469766553657475703e53455455505f413c2f41637469766553657475703e0a2020203c4c6f61644d656e7543617465676f72793e557365723c2f4c6f61644d656e7543617465676f72793e0a2020203c526561644f6e6c793e747275653c2f526561644f6e6c793e0a20203c2f5072657365744865616465723e0a20203c507265736574446174612053657475703d2253455455505f41222053657475704e616d653d225544472052617020547261636b696e67223e0a2020203c506172616d657465727320547970653d225265616c576f726c64223e312034202a2031303020302e3720312030202d332e352032353020312e3220312030202d322035303020312e352031203020322e35203235303020302e3920312030202d322035353030203220312032203220313030303020302e37202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a0a2020203c2f506172616d65746572733e0a2020203c506c7567696e5370656369666963584d4c44617461202f3e0a20203c2f507265736574446174613e0a20203c507265736574446174612053657475703d2253455455505f42223e0a2020203c506172616d657465727320547970653d225265616c576f726c64223e312034202a2031303020302e3720312030202d332e352032353020312e3220312030202d322035303020312e352031203020322e35203235303020302e3920312030202d322035353030203220312032203220313030303020302e37202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a0a2020203c2f506172616d65746572733e0a2020203c506c7567696e5370656369666963584d4c44617461202f3e0a20203c2f507265736574446174613e0a203c2f5072657365743e0a3c2f5072657365744368756e6b584d4c547265653e0a3c4279706173732056657273696f6e3d223122204279706173733d223022202f3e0a</bin>
+               <bin name="editController">
+               </bin>
+               <int name="Version" value="1"/>
+               <int name="Editor Size Count" value="1"/>
+               <string name="Editor Name" value="editor"/>
+               <int name="Editor Width" value="345"/>
+               <int name="Editor Height" value="500"/>
+               <int name="Active" value="1"/>
+               <string name="IDString" value="5653544551314d713130206d6f6e6f00-1"/>
+               <string name="Bay Program" value="" wide="true"/>
+               <int name="BypassTag" value="10004202"/>
+               <member name="Quick Control">
+                  <int name="InputPageSelect" value="0"/>
+                  <int name="ShowInPluginWindow" value="0"/>
+                  <int name="NumberOfQuickControls" value="8"/>
+                  <obj class="CmArray" name="QCDestinations" ID="3808655416">
+                     <int name="ownership" value="1"/>
+                     <list name="obj" type="obj">
+                          <obj class="QCDestinationValue" ID="3120">
+                             <int name="ParameterTag" value="10004202"/>
+                             <string name="NodePath" value="QCRELATIVECHANNELID\0"/>
+                             <string name="OriginalName" value="Bypass" wide="true"/>
+                             <int name="IsRelativePath" value="1"/>
+                             <string name="String" value="Bypass" wide="true"/>
+                          </obj>
+                          <obj class="QCDestinationValue" ID="3121">
+                             <int name="ParameterTag" value="-1"/>
+                             <string name="NodePath" value=""/>
+                             <string name="OriginalName" value=""/>
+                             <int name="IsRelativePath" value="0"/>
+                             <string name="String" value="" wide="true"/>
+                          </obj>
+                          <obj class="QCDestinationValue" ID="3122">
+                             <int name="ParameterTag" value="-1"/>
+                             <string name="NodePath" value=""/>
+                             <string name="OriginalName" value=""/>
+                             <int name="IsRelativePath" value="0"/>
+                             <string name="String" value="" wide="true"/>
+                          </obj>
+                          <obj class="QCDestinationValue" ID="3123">
+                             <int name="ParameterTag" value="-1"/>
+                             <string name="NodePath" value=""/>
+                             <string name="OriginalName" value=""/>
+                             <int name="IsRelativePath" value="0"/>
+                             <string name="String" value="" wide="true"/>
+                          </obj>
+                          <obj class="QCDestinationValue" ID="3124">
+                             <int name="ParameterTag" value="-1"/>
+                             <string name="NodePath" value=""/>
+                             <string name="OriginalName" value=""/>
+                             <int name="IsRelativePath" value="0"/>
+                             <string name="String" value="" wide="true"/>
+                          </obj>
+                          <obj class="QCDestinationValue" ID="3125">
+                             <int name="ParameterTag" value="-1"/>
+                             <string name="NodePath" value=""/>
+                             <string name="OriginalName" value=""/>
+                             <int name="IsRelativePath" value="0"/>
+                             <string name="String" value="" wide="true"/>
+                          </obj>
+                          <obj class="QCDestinationValue" ID="3126">
+                             <int name="ParameterTag" value="-1"/>
+                             <string name="NodePath" value=""/>
+                             <string name="OriginalName" value=""/>
+                             <int name="IsRelativePath" value="0"/>
+                             <string name="String" value="" wide="true"/>
+                          </obj>
+                          <obj class="QCDestinationValue" ID="3127">
+                             <int name="ParameterTag" value="-1"/>
+                             <string name="NodePath" value=""/>
+                             <string name="OriginalName" value=""/>
+                             <int name="IsRelativePath" value="0"/>
+                             <string name="String" value="" wide="true"/>
+                          </obj>
+</list>
+                  </obj>
+                  <int name="RuntimeID" value="3021"/>
+                  <string name="DeviceNode Name" value="Quick Controls" wide="true"/>
+                  <string name="ClassName" value="Quick Controls"/>
+                  <string name="IDString" value="Quick Controls"/>
+                  <int name="NodeFlags" value="6"/>
+                  <int name="NumberClassIDs" value="2"/>
+                  <list name="ClassIDs" type="string">
+                     <item value="AB9705CD467B4D7A946C8860C504F492"/>
+                     <item value="CA1729D088FC4857937F78CC37D45B48"/>
+                  </list>
+               </member>
+               <int name="RuntimeID" value="3022"/>
+            </member>
+            <member name="Patcher">
+               <list name="Prev Output Connections" type="list">
+                  <item>
+                     <int name="Prev Output Speaker Type" value="0"/>
+                     <list name="Prev Output Connection" type="list">
+                        <item>
+                           <int name="ID" value="0"/>
+                           <int name="Arrangement Index" value="0"/>
+                           <int name="Speaker Type" value="0"/>
+                        </item>
+                     </list>
+                  </item>
+               </list>
+               <list name="Input Connections" type="list">
+                  <item>
+                     <int name="Input Speaker Type" value="0"/>
+                     <list name="Input Connection" type="list">
+                        <item>
+                           <int name="ID" value="0"/>
+                           <int name="Arrangement Index" value="0"/>
+                           <int name="Speaker Type" value="0"/>
+                        </item>
+                     </list>
+                  </item>
+               </list>
+            </member>
+            <int name="WasEnableBeforeFreeze" value="0"/>
+            <int name="State" value="1"/>
+            <int name="SlotType" value="-1"/>
+         </item>
+<item>
+            <int name="RuntimeID" value="547"/>
+            <string name="Plugin isA" value="VstCtrlInternalEffect"/>
+            <member name="Plugin">
+               <member name="Plugin UID">
+                  <string name="GUID" value="5653544453414d64656573736572206d" wide="true"/>
+               </member>
+               <string name="Plugin Name" value="DeEsser Mono" wide="true"/>
+               <int name="Audio Input Count" value="1"/>
+               <list name="Audio Input Arrangement" type="list">
+                  <item>
+                     <list name="Type" type="int">
+                        <item value="0"/>
+                     </list>
+                  </item>
+               </list>
+               <int name="Audio Output Count" value="1"/>
+               <list name="Audio Output Arrangement" type="list">
+                  <item>
+                     <list name="Type" type="int">
+                        <item value="0"/>
+                     </list>
+                  </item>
+               </list>
+               <int name="Event Input Count" value="0"/>
+               <int name="Event Output Count" value="0"/>
+               <bin name="audioComponent">0000030200000003000000014453414d73657441000002e6585073743c5072657365744368756e6b584d4c547265652076657273696f6e3d2232223e0a203c507265736574204e616d653d225544472052617020547261636b696e67222047656e65726963547970653d2244455352223e0a20203c5072657365744865616465723e0a2020203c506c7567696e4e616d653e44654573736572204d6f6e6f3c2f506c7567696e4e616d653e0a2020203c506c7567696e537562436f6d703e4453414d3c2f506c7567696e537562436f6d703e0a2020203c506c7567696e56657273696f6e3e31342e302e38332e38343c2f506c7567696e56657273696f6e3e0a2020203c41637469766553657475703e53455455505f413c2f41637469766553657475703e0a2020203c4c6f61644d656e7543617465676f72793e557365723c2f4c6f61644d656e7543617465676f72793e0a2020203c526561644f6e6c793e747275653c2f526561644f6e6c793e0a20203c2f5072657365744865616465723e0a20203c507265736574446174612053657475703d2253455455505f41222053657475704e616d653d225544472052617020547261636b696e67223e0a2020203c506172616d657465727320547970653d225265616c576f726c64223e353530302032202a203720302e35203130202a202a202a202a202a202a202a202a202a0a2020203c2f506172616d65746572733e0a2020203c506c7567696e5370656369666963584d4c44617461202f3e0a20203c2f507265736574446174613e0a20203c507265736574446174612053657475703d2253455455505f42223e0a2020203c506172616d657465727320547970653d225265616c576f726c64223e353530302032202a203720302e35203130202a202a202a202a202a202a202a202a202a0a2020203c2f506172616d65746572733e0a2020203c506c7567696e5370656369666963584d4c44617461202f3e0a20203c2f507265736574446174613e0a203c2f5072657365743e0a3c2f5072657365744368756e6b584d4c547265653e0a3c4279706173732056657273696f6e3d223122204279706173733d223022202f3e0a</bin>
+               <bin name="editController">
+               </bin>
+               <int name="Version" value="1"/>
+               <int name="Editor Size Count" value="1"/>
+               <string name="Editor Name" value="editor"/>
+               <int name="Editor Width" value="345"/>
+               <int name="Editor Height" value="500"/>
+               <int name="Active" value="1"/>
+               <string name="IDString" value="5653544453414d64656573736572206d-1"/>
+               <string name="Bay Program" value="" wide="true"/>
+               <int name="BypassTag" value="10004202"/>
+               <member name="Quick Control">
+                  <int name="InputPageSelect" value="0"/>
+                  <int name="ShowInPluginWindow" value="0"/>
+                  <int name="NumberOfQuickControls" value="8"/>
+                  <obj class="CmArray" name="QCDestinations" ID="3808655416">
+                     <int name="ownership" value="1"/>
+                     <list name="obj" type="obj">
+                          <obj class="QCDestinationValue" ID="3130">
+                             <int name="ParameterTag" value="10004202"/>
+                             <string name="NodePath" value="QCRELATIVECHANNELID\0"/>
+                             <string name="OriginalName" value="Bypass" wide="true"/>
+                             <int name="IsRelativePath" value="1"/>
+                             <string name="String" value="Bypass" wide="true"/>
+                          </obj>
+                          <obj class="QCDestinationValue" ID="3131">
+                             <int name="ParameterTag" value="-1"/>
+                             <string name="NodePath" value=""/>
+                             <string name="OriginalName" value=""/>
+                             <int name="IsRelativePath" value="0"/>
+                             <string name="String" value="" wide="true"/>
+                          </obj>
+                          <obj class="QCDestinationValue" ID="3132">
+                             <int name="ParameterTag" value="-1"/>
+                             <string name="NodePath" value=""/>
+                             <string name="OriginalName" value=""/>
+                             <int name="IsRelativePath" value="0"/>
+                             <string name="String" value="" wide="true"/>
+                          </obj>
+                          <obj class="QCDestinationValue" ID="3133">
+                             <int name="ParameterTag" value="-1"/>
+                             <string name="NodePath" value=""/>
+                             <string name="OriginalName" value=""/>
+                             <int name="IsRelativePath" value="0"/>
+                             <string name="String" value="" wide="true"/>
+                          </obj>
+                          <obj class="QCDestinationValue" ID="3134">
+                             <int name="ParameterTag" value="-1"/>
+                             <string name="NodePath" value=""/>
+                             <string name="OriginalName" value=""/>
+                             <int name="IsRelativePath" value="0"/>
+                             <string name="String" value="" wide="true"/>
+                          </obj>
+                          <obj class="QCDestinationValue" ID="3135">
+                             <int name="ParameterTag" value="-1"/>
+                             <string name="NodePath" value=""/>
+                             <string name="OriginalName" value=""/>
+                             <int name="IsRelativePath" value="0"/>
+                             <string name="String" value="" wide="true"/>
+                          </obj>
+                          <obj class="QCDestinationValue" ID="3136">
+                             <int name="ParameterTag" value="-1"/>
+                             <string name="NodePath" value=""/>
+                             <string name="OriginalName" value=""/>
+                             <int name="IsRelativePath" value="0"/>
+                             <string name="String" value="" wide="true"/>
+                          </obj>
+                          <obj class="QCDestinationValue" ID="3137">
+                             <int name="ParameterTag" value="-1"/>
+                             <string name="NodePath" value=""/>
+                             <string name="OriginalName" value=""/>
+                             <int name="IsRelativePath" value="0"/>
+                             <string name="String" value="" wide="true"/>
+                          </obj>
+</list>
+                  </obj>
+                  <int name="RuntimeID" value="3031"/>
+                  <string name="DeviceNode Name" value="Quick Controls" wide="true"/>
+                  <string name="ClassName" value="Quick Controls"/>
+                  <string name="IDString" value="Quick Controls"/>
+                  <int name="NodeFlags" value="6"/>
+                  <int name="NumberClassIDs" value="2"/>
+                  <list name="ClassIDs" type="string">
+                     <item value="AB9705CD467B4D7A946C8860C504F492"/>
+                     <item value="CA1729D088FC4857937F78CC37D45B48"/>
+                  </list>
+               </member>
+               <int name="RuntimeID" value="3032"/>
+            </member>
+            <member name="Patcher">
+               <list name="Prev Output Connections" type="list">
+                  <item>
+                     <int name="Prev Output Speaker Type" value="0"/>
+                     <list name="Prev Output Connection" type="list">
+                        <item>
+                           <int name="ID" value="0"/>
+                           <int name="Arrangement Index" value="0"/>
+                           <int name="Speaker Type" value="0"/>
+                        </item>
+                     </list>
+                  </item>
+               </list>
+               <list name="Input Connections" type="list">
+                  <item>
+                     <int name="Input Speaker Type" value="0"/>
+                     <list name="Input Connection" type="list">
+                        <item>
+                           <int name="ID" value="0"/>
+                           <int name="Arrangement Index" value="0"/>
+                           <int name="Speaker Type" value="0"/>
+                        </item>
+                     </list>
+                  </item>
+               </list>
+            </member>
+            <int name="WasEnableBeforeFreeze" value="0"/>
+            <int name="State" value="1"/>
+            <int name="SlotType" value="-1"/>
+         </item>
+<item>
+            <int name="RuntimeID" value="548"/>
+            <string name="Plugin isA" value="VstCtrlInternalEffect"/>
+            <member name="Plugin">
+               <member name="Plugin UID">
+                  <string name="GUID" value="5653544c41324d636c612d3261206d6f" wide="true"/>
+               </member>
+               <string name="Plugin Name" value="CLA-2A Mono" wide="true"/>
+               <int name="Audio Input Count" value="1"/>
+               <list name="Audio Input Arrangement" type="list">
+                  <item>
+                     <list name="Type" type="int">
+                        <item value="0"/>
+                     </list>
+                  </item>
+               </list>
+               <int name="Audio Output Count" value="1"/>
+               <list name="Audio Output Arrangement" type="list">
+                  <item>
+                     <list name="Type" type="int">
+                        <item value="0"/>
+                     </list>
+                  </item>
+               </list>
+               <int name="Event Input Count" value="0"/>
+               <int name="Event Output Count" value="0"/>
+               <bin name="audioComponent">000005f700000003000000014c41324d73657441000005db585073743c5072657365744368756e6b584d4c547265652076657273696f6e3d2232223e0a203c507265736574204e616d653d225544472052617020547261636b696e67222047656e65726963547970653d224c413241223e0a20203c5072657365744865616465723e0a2020203c506c7567696e4e616d653e434c412d3241204d6f6e6f3c2f506c7567696e4e616d653e0a2020203c506c7567696e537562436f6d703e4c41324d3c2f506c7567696e537562436f6d703e0a2020203c506c7567696e56657273696f6e3e31342e302e38332e38343c2f506c7567696e56657273696f6e3e0a2020203c41637469766553657475703e53455455505f413c2f41637469766553657475703e0a2020203c4c6f61644d656e7543617465676f72793e557365723c2f4c6f61644d656e7543617465676f72793e0a2020203c526561644f6e6c793e747275653c2f526561644f6e6c793e0a20203c2f5072657365744865616465723e0a20203c507265736574446174612053657475703d2253455455505f41222053657475704e616d653d225544472052617020547261636b696e67223e0a2020203c506172616d657465727320547970653d225265616c576f726c64223e2a202a202a202a202a2031202a2031202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a2031202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202d340a2020203c2f506172616d65746572733e0a2020203c506c7567696e5370656369666963584d4c44617461202f3e0a20203c2f507265736574446174613e0a20203c507265736574446174612053657475703d2253455455505f42223e0a2020203c506172616d657465727320547970653d225265616c576f726c64223e2a202a202a202a202a2031202a2031202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a2031202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202a202d340a2020203c2f506172616d65746572733e0a2020203c506c7567696e5370656369666963584d4c44617461202f3e0a20203c2f507265736574446174613e0a203c2f5072657365743e0a3c2f5072657365744368756e6b584d4c547265653e0a3c4279706173732056657273696f6e3d223122204279706173733d223022202f3e0a</bin>
+               <bin name="editController">
+               </bin>
+               <int name="Version" value="1"/>
+               <int name="Editor Size Count" value="1"/>
+               <string name="Editor Name" value="editor"/>
+               <int name="Editor Width" value="345"/>
+               <int name="Editor Height" value="500"/>
+               <int name="Active" value="1"/>
+               <string name="IDString" value="5653544c41324d636c612d3261206d6f-1"/>
+               <string name="Bay Program" value="" wide="true"/>
+               <int name="BypassTag" value="10004202"/>
+               <member name="Quick Control">
+                  <int name="InputPageSelect" value="0"/>
+                  <int name="ShowInPluginWindow" value="0"/>
+                  <int name="NumberOfQuickControls" value="8"/>
+                  <obj class="CmArray" name="QCDestinations" ID="3808655416">
+                     <int name="ownership" value="1"/>
+                     <list name="obj" type="obj">
+                          <obj class="QCDestinationValue" ID="3140">
+                             <int name="ParameterTag" value="10004202"/>
+                             <string name="NodePath" value="QCRELATIVECHANNELID\0"/>
+                             <string name="OriginalName" value="Bypass" wide="true"/>
+                             <int name="IsRelativePath" value="1"/>
+                             <string name="String" value="Bypass" wide="true"/>
+                          </obj>
+                          <obj class="QCDestinationValue" ID="3141">
+                             <int name="ParameterTag" value="-1"/>
+                             <string name="NodePath" value=""/>
+                             <string name="OriginalName" value=""/>
+                             <int name="IsRelativePath" value="0"/>
+                             <string name="String" value="" wide="true"/>
+                          </obj>
+                          <obj class="QCDestinationValue" ID="3142">
+                             <int name="ParameterTag" value="-1"/>
+                             <string name="NodePath" value=""/>
+                             <string name="OriginalName" value=""/>
+                             <int name="IsRelativePath" value="0"/>
+                             <string name="String" value="" wide="true"/>
+                          </obj>
+                          <obj class="QCDestinationValue" ID="3143">
+                             <int name="ParameterTag" value="-1"/>
+                             <string name="NodePath" value=""/>
+                             <string name="OriginalName" value=""/>
+                             <int name="IsRelativePath" value="0"/>
+                             <string name="String" value="" wide="true"/>
+                          </obj>
+                          <obj class="QCDestinationValue" ID="3144">
+                             <int name="ParameterTag" value="-1"/>
+                             <string name="NodePath" value=""/>
+                             <string name="OriginalName" value=""/>
+                             <int name="IsRelativePath" value="0"/>
+                             <string name="String" value="" wide="true"/>
+                          </obj>
+                          <obj class="QCDestinationValue" ID="3145">
+                             <int name="ParameterTag" value="-1"/>
+                             <string name="NodePath" value=""/>
+                             <string name="OriginalName" value=""/>
+                             <int name="IsRelativePath" value="0"/>
+                             <string name="String" value="" wide="true"/>
+                          </obj>
+                          <obj class="QCDestinationValue" ID="3146">
+                             <int name="ParameterTag" value="-1"/>
+                             <string name="NodePath" value=""/>
+                             <string name="OriginalName" value=""/>
+                             <int name="IsRelativePath" value="0"/>
+                             <string name="String" value="" wide="true"/>
+                          </obj>
+                          <obj class="QCDestinationValue" ID="3147">
+                             <int name="ParameterTag" value="-1"/>
+                             <string name="NodePath" value=""/>
+                             <string name="OriginalName" value=""/>
+                             <int name="IsRelativePath" value="0"/>
+                             <string name="String" value="" wide="true"/>
+                          </obj>
+</list>
+                  </obj>
+                  <int name="RuntimeID" value="3041"/>
+                  <string name="DeviceNode Name" value="Quick Controls" wide="true"/>
+                  <string name="ClassName" value="Quick Controls"/>
+                  <string name="IDString" value="Quick Controls"/>
+                  <int name="NodeFlags" value="6"/>
+                  <int name="NumberClassIDs" value="2"/>
+                  <list name="ClassIDs" type="string">
+                     <item value="AB9705CD467B4D7A946C8860C504F492"/>
+                     <item value="CA1729D088FC4857937F78CC37D45B48"/>
+                  </list>
+               </member>
+               <int name="RuntimeID" value="3042"/>
+            </member>
+            <member name="Patcher">
+               <list name="Prev Output Connections" type="list">
+                  <item>
+                     <int name="Prev Output Speaker Type" value="0"/>
+                     <list name="Prev Output Connection" type="list">
+                        <item>
+                           <int name="ID" value="0"/>
+                           <int name="Arrangement Index" value="0"/>
+                           <int name="Speaker Type" value="0"/>
+                        </item>
+                     </list>
+                  </item>
+               </list>
+               <list name="Input Connections" type="list">
+                  <item>
+                     <int name="Input Speaker Type" value="0"/>
+                     <list name="Input Connection" type="list">
+                        <item>
+                           <int name="ID" value="0"/>
+                           <int name="Arrangement Index" value="0"/>
+                           <int name="Speaker Type" value="0"/>
+                        </item>
+                     </list>
+                  </item>
+               </list>
+            </member>
+            <int name="WasEnableBeforeFreeze" value="0"/>
+            <int name="State" value="1"/>
+            <int name="SlotType" value="-1"/>
+         </item>
+         <item>
+            <int name="RuntimeID" value="549"/>
+            <int name="State" value="0"/>
+            <int name="SlotType" value="-1"/>
+         </item>
+         <item>
+            <int name="RuntimeID" value="550"/>
+            <int name="State" value="0"/>
+            <int name="SlotType" value="-1"/>
+         </item>
+         <item>
+            <int name="RuntimeID" value="551"/>
+            <int name="State" value="0"/>
+            <int name="SlotType" value="-1"/>
+         </item>
+         <item>
+            <int name="RuntimeID" value="552"/>
+            <int name="State" value="0"/>
+            <int name="SlotType" value="-1"/>
+         </item>
+         <item>
+            <int name="RuntimeID" value="553"/>
+            <int name="State" value="0"/>
+            <int name="SlotType" value="-1"/>
+         </item>
+         <item>
+            <int name="RuntimeID" value="554"/>
+            <int name="State" value="0"/>
+            <int name="SlotType" value="-1"/>
+         </item>
+         <item>
+            <int name="RuntimeID" value="555"/>
+            <int name="State" value="0"/>
+            <int name="SlotType" value="-1"/>
+         </item>
+         <item>
+            <int name="RuntimeID" value="556"/>
+            <int name="State" value="0"/>
+            <int name="SlotType" value="-1"/>
+         </item>
+         <item>
+            <int name="RuntimeID" value="557"/>
+            <int name="State" value="0"/>
+            <int name="SlotType" value="-1"/>
+         </item>
+         <item>
+            <int name="RuntimeID" value="558"/>
+            <int name="State" value="0"/>
+            <int name="SlotType" value="-1"/>
+         </item>
+         <item>
+            <int name="RuntimeID" value="559"/>
+            <int name="State" value="0"/>
+            <int name="SlotType" value="-1"/>
+         </item>
+      </list>
+      <int name="SummingMode" value="1"/>
+   </member>
+</FxChainPreset>
