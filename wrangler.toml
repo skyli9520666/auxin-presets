@@ -23,4 +23,18 @@ database_name = "cloudflare-pay-db"
 database_id = "29ad615e-6eb2-41fd-b6ee-e5e6f5801c13"
 migrations_dir = "migrations"
 
+# Waffo webhook（公钥非机密，直接 vars；填了才能验签）
+[vars]
+WAFFO_MODE = "test"
+WAFFO_TEST_PUBLIC_KEY = """-----BEGIN PUBLIC KEY-----
+MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxnmRY6yMMA3lVqmAU6ZG
+b1sjL/+r/z6E+ZjkXaDAKiqOhk9rpazni0bNsGXwmftTPk9jy2wn+j6JHODD/WH/
+SCnSfvKkLIjy4Hk7BuCgB174C0ydan7J+KgXLkOwgCAxxB68t2tezldwo74ZpXgn
+F49opzMvQ9prEwIAWOE+kV9iK6gx/AckSMtHIHpUesoPDkldpmFHlB2qpf1vsFTZ
+5kD6DmGl+2GIVK01aChy2lk8pLv0yUMu18v44sLkO5M44TkGPJD9qG09wrvVG2wp
+OTVCn1n5pP8P+HRLcgzbUB3OlZVfdFurn6EZwtyL4ZD9kdkQ4EZE/9inKcp3c1h4
+xwIDAQAB
+-----END PUBLIC KEY-----"""
+# WAFFO_LIVE_PUBLIC_KEY = "-----BEGIN PUBLIC KEY----- ..."
+
 # R2 桶 auxin-presets 待 Dashboard 启用 R2 后添加 binding，并把文件迁过去

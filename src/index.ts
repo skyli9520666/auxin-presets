@@ -8,10 +8,15 @@
 // 其余路径 → ASSETS 静态资源 + SPA fallback
 import { TERMS_HTML, PRIVACY_HTML } from "./policies";
 import { PRICING_HTML } from "./pricing";
+import { verifyWaffoSignature } from "./waffo";
 
 export interface Env {
   DB: D1Database;
   ASSETS: Fetcher;
+  // Waffo webhook（公钥非机密，放 vars）
+  WAFFO_MODE?: string; // "test" | "live"
+  WAFFO_TEST_PUBLIC_KEY?: string;
+  WAFFO_LIVE_PUBLIC_KEY?: string;
 }
 
 interface ProductRow {
@@ -229,6 +234,42 @@ async function handleAnalyze(env: Env, request: Request): Promise<Response> {
   });
 }
 
+// ---------- Waffo webhook：验签 + 事件落库 ----------
+async function handleWaffoWebhook(env: Env, request: Request): Promise<Response> {
+  const rawBody = await request.text();
+  const sig = request.headers.get("x-waffo-signature") || "";
+  const mode = env.WAFFO_MODE || "test";
+  const key = mode === "live" ? env.WAFFO_LIVE_PUBLIC_KEY : env.WAFFO_TEST_PUBLIC_KEY;
+
+  if (!key) return json({ error: "public key not configured" }, 500);
+  const ok = await verifyWaffoSignature(rawBody, sig, key);
+  if (!ok) {
+    console.error("waffo verify failed, sig:", sig.slice(0, 80));
+    return json({ error: "invalid signature" }, 401);
+  }
+
+  let event: Record<string, unknown> = {};
+  try {
+    event = JSON.parse(rawBody);
+  } catch {
+    // 原始 body 未必是 JSON，忽略
+  }
+  // Waffo 事件字段是 eventType（不是 type），兼容两种
+  const evType = String(event.eventType ?? event.type ?? "unknown");
+  const evId = String(event.id ?? event.eventId ?? "");
+  try {
+    await env.DB.prepare("INSERT INTO webhook_events (id, type, mode, payload) VALUES (?,?,?,?)")
+      .bind(evId, evType, mode, rawBody)
+      .run();
+  } catch (e) {
+    console.error("persist webhook event FAILED:", e instanceof Error ? e.message : String(e));
+  }
+  return json({ received: true, event: evType }, 200);
+
+  // 立即 200，业务处理异步/后续批次
+  return json({ received: true, event: event.type ?? "unknown" }, 200);
+}
+
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
@@ -242,6 +283,11 @@ export default {
     try {
       if (path === "/api/presets" && request.method === "GET") return await handleList(env);
       if (path === "/api/analyze" && request.method === "POST") return await handleAnalyze(env, request);
+      if (path === "/api/webhook/waffo") {
+        // POST = 真投递；GET/HEAD 显式返回 200，避免掉进 ASSETS 的 307 重定向让 Waffo 校验报「URL 重定向」
+        if (request.method === "POST") return await handleWaffoWebhook(env, request);
+        return json({ endpoint: "waffo webhook", status: "active", method: "POST" }, 200);
+      }
       const detail = path.match(/^\/api\/presets\/([^/]+)$/);
       if (detail) return await handleDetail(env, decodeURIComponent(detail[1]));
       const dl = path.match(/^\/api\/download\/([^/]+)$/);
